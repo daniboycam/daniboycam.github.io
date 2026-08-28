@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Batista | Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">DB.</div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1>Olá, eu sou <span class="highlight">Daniel Batista</span></h1>
+                <p class="subtitle">Estudante de Engenharia de Software | Universidade de Brasília</p>
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                    <a href="https://github.com/daniboycam" target="_blank" class="btn btn-secondary"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://linkedin.com/in/daniel-batista-2687452b8" target="_blank" class="btn btn-secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://avatars.githubusercontent.com/u/163921140?v=4" alt="Daniel Batista">
+            </div>
+        </section>
+
+        <section id="sobre" class="about-section">
+            <h2>Sobre Mim</h2>
+            <p>Estudante do 8º semestre de Engenharia de Software na Universidade de Brasília (UnB). Tenho experiência prática em desenvolvimento Frontend e Backend, com base teórica sólida em matemática aplicada a redes neurais e modelos de linguagem (LLMs).</p>
+            <br>
+            <p>Sou organizado, <em>hands-on</em> e busco aprendizado constante, tendo participado de eventos da BYD e do Banco do Brasil na área de cibersegurança. Inglês fluente.</p>
+            
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <p>HTML, CSS, Next.js, UI/UX, Figma</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend & Ferramentas</h3>
+                    <p>Java, C, Python, Git, IntelliJ</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Inteligência Artificial</h3>
+                    <p>Redes Neurais, LLMs, Classificação de Imagens com Jupyter Notebook</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="projects-section">
+            <h2>Projetos em Destaque</h2>
+            <div class="projects-grid">
+                
+                <!-- Projeto 1 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Clothing Store</h3>
+                        <p>Landing page moderna para venda de roupas desenvolvida com foco em UI/UX e responsividade.</p>
+                        <div class="tags">
+                            <span>TypeScript</span>
+                            <span>Front-end</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://clothing-store-rho-ten.vercel.app" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/daniboycam/Clothing-Store" target="_blank"><i class="fab fa-github"></i> Repositório</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>API EventosTec</h3>
+                        <p>Uma API desenvolvida para gerenciar eventos tecnológicos, demonstrando sólidas práticas de desenvolvimento back-end.</p>
+                        <div class="tags">
+                            <span>Java</span>
+                            <span>Back-end</span>
+                            <span>API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/daniboycam/api-eventostec" target="_blank"><i class="fab fa-github"></i> Repositório</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Cegoinha (Projeto Integrador P1)</h3>
+                        <p>Carrinho autônomo que segue trajetos definidos por um usuário em uma interface usando ESP32, WebSocket e LittleFS.</p>
+                        <div class="tags">
+                            <span>C++</span>
+                            <span>IoT / ESP32</span>
+                            <span>WebSocket</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/cunha-luiss/Projeto-Integrador-2025-2" target="_blank"><i class="fab fa-github"></i> Repositório</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <div class="footer-content">
+            <h2>Vamos Conversar?</h2>
+            <p>Estou sempre aberto a novas oportunidades e conexões.</p>
+            <div class="social-links">
+                <a href="https://github.com/daniboycam" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/daniel-batista-2687452b8" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:danielbatista1908112@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Daniel Batista. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
