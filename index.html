@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daniel Batista | Portfólio</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=3">
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts -->
@@ -19,6 +19,9 @@
                 <li><a href="#projetos">Projetos</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Mudar Tema">
+                <i class="fas fa-sun"></i>
+            </button>
         </nav>
     </header>
 
@@ -46,16 +49,12 @@
             
             <div class="skills-container">
                 <div class="skill-category">
-                    <h3>Frontend</h3>
-                    <p>HTML, CSS, Next.js, UI/UX, Figma</p>
+                    <h3>Frameworks e Ferramentas</h3>
+                    <p>React, Figma, Node.js, NestJS, Spring Boot, Git</p>
                 </div>
                 <div class="skill-category">
-                    <h3>Backend & Ferramentas</h3>
-                    <p>Java, C, Python, Git, IntelliJ</p>
-                </div>
-                <div class="skill-category">
-                    <h3>Inteligência Artificial</h3>
-                    <p>Redes Neurais, LLMs, Classificação de Imagens com Jupyter Notebook</p>
+                    <h3>Linguagens</h3>
+                    <p>JavaScript, TypeScript, Java, Python, C, HTML, CSS</p>
                 </div>
             </div>
         </section>
@@ -64,31 +63,31 @@
             <h2>Projetos em Destaque</h2>
             <div class="projects-grid">
                 
-                <!-- Projeto 1 -->
+                <!-- Projeto 1: Requisitos -->
                 <div class="project-card">
                     <div class="project-content">
-                        <h3>Clothing Store</h3>
-                        <p>Landing page moderna para venda de roupas desenvolvida com foco em UI/UX e responsividade.</p>
+                        <h3>Requisitos de Software: CyberSetor</h3>
+                        <p>Projeto focado na Engenharia de Requisitos para um sistema de gestão de software (CyberSetor). Envolveu elicitação, modelagem UML, criação de backlog e documentação técnica.</p>
                         <div class="tags">
-                            <span>TypeScript</span>
-                            <span>Front-end</span>
+                            <span>Engenharia de Requisitos</span>
+                            <span>UML</span>
+                            <span>Documentação</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://clothing-store-rho-ten.vercel.app" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                            <a href="https://github.com/daniboycam/Clothing-Store" target="_blank"><i class="fab fa-github"></i> Repositório</a>
+                            <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T02-CyberSetor" target="_blank"><i class="fab fa-github"></i> Repositório</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Projeto 2 -->
+                <!-- Projeto 3: API EventosTec -->
                 <div class="project-card">
                     <div class="project-content">
                         <h3>API EventosTec</h3>
-                        <p>Uma API desenvolvida para gerenciar eventos tecnológicos, demonstrando sólidas práticas de desenvolvimento back-end.</p>
+                        <p>Uma API robusta desenvolvida para gerenciar eventos tecnológicos, demonstrando práticas sólidas de back-end corporativo e arquitetura de software.</p>
                         <div class="tags">
                             <span>Java</span>
                             <span>Back-end</span>
-                            <span>API</span>
+                            <span>API REST</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/daniboycam/api-eventostec" target="_blank"><i class="fab fa-github"></i> Repositório</a>
@@ -96,18 +95,35 @@
                     </div>
                 </div>
 
-                <!-- Projeto 3 -->
+                <!-- Projeto 2: IHC -->
                 <div class="project-card">
                     <div class="project-content">
-                        <h3>Cegoinha (Projeto Integrador P1)</h3>
-                        <p>Carrinho autônomo que segue trajetos definidos por um usuário em uma interface usando ESP32, WebSocket e LittleFS.</p>
+                        <h3>Interação Humano-Computador</h3>
+                        <p>Avaliação heurística, prototipação de alta fidelidade no Figma e testes de usabilidade aplicados a um sistema real, com foco total em UX/UI.</p>
                         <div class="tags">
-                            <span>C++</span>
-                            <span>IoT / ESP32</span>
-                            <span>WebSocket</span>
+                            <span>UX / UI</span>
+                            <span>Figma</span>
+                            <span>Acessibilidade</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/cunha-luiss/Projeto-Integrador-2025-2" target="_blank"><i class="fab fa-github"></i> Repositório</a>
+                            <a href="https://github.com/Interacao-Humano-Computador/2026.2-Grupo07" target="_blank"><i class="fab fa-github"></i> Repositório</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 4: Clothing Store -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Clothing Store</h3>
+                        <p>Landing page moderna para um e-commerce de roupas. Projeto desenvolvido com forte foco em design visual, UI responsiva e componentização.</p>
+                        <div class="tags">
+                            <span>TypeScript</span>
+                            <span>Next.js</span>
+                            <span>Front-end</span>
+                        </div>
+                        <div class="project-links">
+                            
+                            <a href="https://github.com/daniboycam/Clothing-Store" target="_blank"><i class="fab fa-github"></i> Repositório</a>
                         </div>
                     </div>
                 </div>
@@ -129,6 +145,6 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=3"></script>
 </body>
 </html>
