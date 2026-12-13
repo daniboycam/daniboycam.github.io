@@ -46,7 +46,8 @@ const body = document.body;
 const themeIcon = themeToggle.querySelector('i');
 
 // Verifica se há preferência salva
-const currentTheme = localStorage.getItem('theme');
+let currentTheme = null;
+try { currentTheme = localStorage.getItem('theme'); } catch (e) {}
 if (currentTheme === 'light') {
     body.classList.add('light-mode');
     themeIcon.classList.replace('fa-sun', 'fa-moon');
@@ -55,10 +56,30 @@ if (currentTheme === 'light') {
 themeToggle.addEventListener('click', () => {
     body.classList.toggle('light-mode');
     if (body.classList.contains('light-mode')) {
-        localStorage.setItem('theme', 'light');
+        try { localStorage.setItem('theme', 'light'); } catch (e) {}
         themeIcon.classList.replace('fa-sun', 'fa-moon');
     } else {
-        localStorage.setItem('theme', 'dark');
+        try { localStorage.setItem('theme', 'dark'); } catch (e) {}
         themeIcon.classList.replace('fa-moon', 'fa-sun');
     }
 });
+
+// Alternador de idioma (PT padrão, EN secundário)
+(function () {
+    const nodes = Array.from(document.querySelectorAll('[data-en]'));
+    nodes.forEach(n => n.setAttribute('data-pt', n.textContent));
+    const btn = document.getElementById('lang-toggle');
+    let en = false;
+    try { en = localStorage.getItem('lang') === 'en'; } catch (e) {}
+    function apply() {
+        nodes.forEach(n => { n.textContent = en ? n.getAttribute('data-en') : n.getAttribute('data-pt'); });
+        document.documentElement.lang = en ? 'en' : 'pt-BR';
+        btn.textContent = en ? 'PT' : 'EN';
+    }
+    btn.addEventListener('click', () => {
+        en = !en;
+        try { localStorage.setItem('lang', en ? 'en' : 'pt'); } catch (e) {}
+        apply();
+    });
+    if (en) apply();
+})();

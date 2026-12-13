@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daniel Batista | Portfólio</title>
-    <link rel="stylesheet" href="style.css?v=3">
+    <meta name="description" content="Estudante de Engenharia de Software na UnB, com foco em requisitos e backend. Projetos: CyberSetor, IHC, Galo Acadêmico e mais.">
+    <link rel="stylesheet" href="style.css?v=4">
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts -->
@@ -15,23 +16,27 @@
         <nav>
             <div class="logo">DB.</div>
             <ul class="nav-links">
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#contato">Contato</a></li>
+                <li><a href="#sobre" data-en="About">Sobre</a></li>
+                <li><a href="#projetos" data-en="Projects">Projetos</a></li>
+                <li><a href="#contato" data-en="Contact">Contato</a></li>
             </ul>
-            <button id="theme-toggle" class="theme-toggle" aria-label="Mudar Tema">
-                <i class="fas fa-sun"></i>
-            </button>
+            <div class="nav-actions">
+                <button id="lang-toggle" class="theme-toggle lang-toggle" aria-label="Alternar idioma">EN</button>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Mudar Tema">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
         </nav>
     </header>
 
     <main>
         <section id="hero" class="hero-section">
             <div class="hero-content">
-                <h1>Olá, eu sou <span class="highlight">Daniel Batista</span></h1>
-                <p class="subtitle">Estudante de Engenharia de Software | Universidade de Brasília</p>
+                <h1><span data-en="Hi, I am">Olá, eu sou</span> <span class="highlight">Daniel Batista</span></h1>
+                <p class="subtitle" data-en="Software Engineering student at the University of Brasília, focused on requirements and backend. Looking for an internship.">Estudante de Engenharia de Software na Universidade de Brasília, com foco em requisitos e backend. Em busca de estágio.</p>
                 <div class="hero-buttons">
-                    <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                    <a href="#projetos" class="btn btn-primary" data-en="See projects">Ver Projetos</a>
+                    <a href="Curriculo-Daniel-Batista.pdf" target="_blank" class="btn btn-secondary"><i class="fas fa-file-pdf"></i> <span data-en="Resume">Currículo</span></a>
                     <a href="https://github.com/daniboycam" target="_blank" class="btn btn-secondary"><i class="fab fa-github"></i> GitHub</a>
                     <a href="https://linkedin.com/in/daniel-batista-2687452b8" target="_blank" class="btn btn-secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
                 </div>
@@ -42,88 +47,145 @@
         </section>
 
         <section id="sobre" class="about-section">
-            <h2>Sobre Mim</h2>
-            <p>Estudante do 8º semestre de Engenharia de Software na Universidade de Brasília (UnB). Tenho experiência prática em desenvolvimento Frontend e Backend, com base teórica sólida em matemática aplicada a redes neurais e modelos de linguagem (LLMs).</p>
+            <h2 data-en="About me">Sobre Mim</h2>
+            <p data-en="9th-semester Software Engineering student at the University of Brasília (UnB). I like the part of software that happens before the code: understanding who the users are and what they need. Then I build it, with backend as my main interest. I have a foundation in mathematics applied to neural networks and language models (LLMs).">Estudante do 9º semestre de Engenharia de Software na Universidade de Brasília (UnB). Gosto da parte do software que acontece antes do código: entender quem são os usuários e o que precisam. Depois construo, com o backend como principal interesse. Tenho base em matemática aplicada a redes neurais e modelos de linguagem (LLMs).</p>
             <br>
-            <p>Sou organizado, <em>hands-on</em> e busco aprendizado constante, tendo participado de eventos da BYD e do Banco do Brasil na área de cibersegurança. Inglês fluente.</p>
+            <p data-en="Organized, hands-on, always learning. I took part in BYD and Banco do Brasil events on cybersecurity. Fluent English.">Sou organizado, <em>hands-on</em> e busco aprendizado constante, tendo participado de eventos da BYD e do Banco do Brasil na área de cibersegurança. Inglês fluente.</p>
             
             <div class="skills-container">
                 <div class="skill-category">
-                    <h3>Frameworks e Ferramentas</h3>
+                    <h3 data-en="Frameworks and tools">Frameworks e Ferramentas</h3>
                     <p>React, Figma, Node.js, NestJS, Spring Boot, Git</p>
                 </div>
                 <div class="skill-category">
-                    <h3>Linguagens</h3>
-                    <p>JavaScript, TypeScript, Java, Python, C, HTML, CSS</p>
+                    <h3 data-en="Languages">Linguagens</h3>
+                    <p>JavaScript, TypeScript, Java, Python, C, C++, SQL, HTML, CSS</p>
+                </div>
+                <div class="skill-category">
+                    <h3 data-en="Data">Dados</h3>
+                    <p>SQL, PostgreSQL, Pentaho, Power BI, Jupyter</p>
                 </div>
             </div>
         </section>
 
         <section id="projetos" class="projects-section">
-            <h2>Projetos em Destaque</h2>
+            <h2 data-en="Featured Projects">Projetos em Destaque</h2>
             <div class="projects-grid">
-                
-                <!-- Projeto 1: Requisitos -->
+
+                <!-- PRJ-01: Requisitos -->
                 <div class="project-card">
                     <div class="project-content">
-                        <h3>Requisitos de Software: CyberSetor</h3>
-                        <p>Projeto focado na Engenharia de Requisitos para um sistema de gestão de software (CyberSetor). Envolveu elicitação, modelagem UML, criação de backlog e documentação técnica.</p>
+                        <h3>Requisitos de Software: CyberSetor <span class="status" data-en="in development">em desenvolvimento</span></h3>
+                        <p data-en="Integrated system for operations and goal tracking for Instituto Cultural e Social No Setor, built with a real client using ScrumXP. It brings together participant registration, mobile attendance in the field, tracking of public-notice goals and reports for accountability.">Sistema integrado de gestão operacional e apuração de metas para o Instituto Cultural e Social No Setor, feito com cliente real em ScrumXP. Reúne inscrição de participantes, chamada em campo pelo celular, acompanhamento de metas de editais e relatórios para prestação de contas.</p>
                         <div class="tags">
                             <span>Engenharia de Requisitos</span>
-                            <span>UML</span>
+                            <span>ScrumXP</span>
+                            <span>BPMN</span>
                             <span>Documentação</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T02-CyberSetor" target="_blank"><i class="fab fa-github"></i> Repositório</a>
+                            <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T02-CyberSetor" target="_blank"><i class="fab fa-github"></i> <span data-en="Repository">Repositório</span></a>
+                            <a href="https://mdsreq-fga-unb.github.io/REQ-2026.2-T02-CyberSetor/" target="_blank"><i class="fas fa-book"></i> <span data-en="Docs">Documentação</span></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Projeto 3: API EventosTec -->
+                <!-- PRJ-02: IHC -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 data-en="Human-Computer Interaction">Interação Humano-Computador</h3>
+                        <p data-en="Full HCI project: user profile, personas, scenarios, task analysis (HTA), paper prototype and inspections of other groups.">Projeto completo de IHC: perfil de usuário, personas, cenários, análise de tarefas (HTA), protótipo em papel e inspeções de outros grupos.</p>
+                        <div class="tags">
+                            <span>UX / UI</span>
+                            <span>Personas</span>
+                            <span>HTA</span>
+                            <span>Avaliação heurística</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Interacao-Humano-Computador/2026.2-Grupo07" target="_blank"><i class="fab fa-github"></i> <span data-en="Repository">Repositório</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRJ-04: Galo Acadêmico -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Galo Acadêmico <span class="status" data-en="in production">em produção</span></h3>
+                        <p data-en="Public collection of academic and multimedia work about Clube Atlético Mineiro, typed end to end, with integration and E2E tests and a deploy pipeline.">Acervo público de produções acadêmicas e multimídia sobre o Clube Atlético Mineiro, tipado de ponta a ponta, com testes de integração e E2E e pipeline de deploy.</p>
+                        <div class="tags">
+                            <span>Next.js</span>
+                            <span>Prisma</span>
+                            <span>PostgreSQL</span>
+                            <span>Playwright</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <h2 class="more-title" data-en="More Work">Mais Trabalhos</h2>
+            <div class="projects-grid more">
+
+                <!-- Compilador Portugol -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 data-en="Portugol Compiler">Compilador de Portugol</h3>
+                        <p data-en="Compiler from Portugol to C++, built in the Compilers course. Lexical and syntactic analysis with Flex and Bison, symbol table and abstract syntax tree, covered by automated tests per phase and CI.">Compilador de Portugol para C++, feito na disciplina de Compiladores. Análise léxica e sintática com Flex e Bison, tabela de símbolos e árvore sintática abstrata, com testes automatizados por fase e CI.</p>
+                        <div class="tags">
+                            <span>C++</span>
+                            <span>Flex</span>
+                            <span>Bison</span>
+                            <span>CMake</span>
+                            <span>GoogleTest</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/daniboycam/Grupo-12-Portugol-to-C-Compiler" target="_blank"><i class="fab fa-github"></i> <span data-en="Repository">Repositório</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- API EventosTec -->
                 <div class="project-card">
                     <div class="project-content">
                         <h3>API EventosTec</h3>
-                        <p>Uma API robusta desenvolvida para gerenciar eventos tecnológicos, demonstrando práticas sólidas de back-end corporativo e arquitetura de software.</p>
+                        <p data-en="RESTful API in Java and Spring Boot to manage event platforms.">API REST em Java e Spring Boot para gerenciar plataformas de eventos.</p>
                         <div class="tags">
                             <span>Java</span>
-                            <span>Back-end</span>
+                            <span>Spring Boot</span>
                             <span>API REST</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/daniboycam/api-eventostec" target="_blank"><i class="fab fa-github"></i> Repositório</a>
+                            <a href="https://github.com/daniboycam/api-eventostec" target="_blank"><i class="fab fa-github"></i> <span data-en="Repository">Repositório</span></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Projeto 2: IHC -->
-                <div class="project-card">
-                    <div class="project-content">
-                        <h3>Interação Humano-Computador</h3>
-                        <p>Avaliação heurística, prototipação de alta fidelidade no Figma e testes de usabilidade aplicados a um sistema real, com foco total em UX/UI.</p>
-                        <div class="tags">
-                            <span>UX / UI</span>
-                            <span>Figma</span>
-                            <span>Acessibilidade</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Interacao-Humano-Computador/2026.2-Grupo07" target="_blank"><i class="fab fa-github"></i> Repositório</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 4: Clothing Store -->
+                <!-- Clothing Store -->
                 <div class="project-card">
                     <div class="project-content">
                         <h3>Clothing Store</h3>
-                        <p>Landing page moderna para um e-commerce de roupas. Projeto desenvolvido com forte foco em design visual, UI responsiva e componentização.</p>
+                        <p data-en="Responsive clothing e-commerce built with Next.js and Tailwind, focused on visual design and componentization.">E-commerce de roupas responsivo, feito com Next.js e Tailwind, com foco em design visual e componentização.</p>
                         <div class="tags">
                             <span>TypeScript</span>
                             <span>Next.js</span>
                             <span>Front-end</span>
                         </div>
                         <div class="project-links">
-                            
-                            <a href="https://github.com/daniboycam/Clothing-Store" target="_blank"><i class="fab fa-github"></i> Repositório</a>
+                            <a href="https://clothing-store-rho-ten.vercel.app" target="_blank"><i class="fas fa-up-right-from-square"></i> Demo</a>
+                            <a href="https://github.com/daniboycam/Clothing-Store" target="_blank"><i class="fab fa-github"></i> <span data-en="Repository">Repositório</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BD e BI -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 data-en="Databases and BI">Bancos de Dados e BI</h3>
+                        <p data-en="Conceptual, logical and physical modeling, triggers and procedures, an ETL pipeline in Pentaho and two Power BI dashboards.">Modelagem conceitual, lógica e física, triggers e procedures, pipeline ETL no Pentaho e dois dashboards no Power BI.</p>
+                        <div class="tags">
+                            <span>SQL</span>
+                            <span>Pentaho</span>
+                            <span>Power BI</span>
                         </div>
                     </div>
                 </div>
@@ -134,8 +196,8 @@
 
     <footer id="contato">
         <div class="footer-content">
-            <h2>Vamos Conversar?</h2>
-            <p>Estou sempre aberto a novas oportunidades e conexões.</p>
+            <h2 data-en="Let's Talk?">Vamos Conversar?</h2>
+            <p data-en="Always open to new opportunities and connections.">Estou sempre aberto a novas oportunidades e conexões.</p>
             <div class="social-links">
                 <a href="https://github.com/daniboycam" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
                 <a href="https://linkedin.com/in/daniel-batista-2687452b8" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
@@ -145,6 +207,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>
